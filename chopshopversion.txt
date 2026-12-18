@@ -1,1 +1,4 @@
-BETA 0.52
+BETA 0.52.1
+https://ko-fi.com/s/18407d6c3d
+S950 floppies saved by an HxC floppy emulator (.hfe) now open, on the Explorer page and with File ▸ Open Kit.
+New: Help ▸ Send Feedback… sends a message (and, if you choose, the app's report) to the developer from inside the app.
