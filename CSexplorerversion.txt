@@ -1,1 +1,4 @@
-BETA 0.1.4
+BETA 0.1.5
+https://ko-fi.com/s/f7f4b83160
+S950 floppies saved by an HxC floppy emulator (.hfe) now open: browse, play, copy sounds out and in.
+New: Help ▸ Send Feedback… sends a message (and, if you choose, the app's report) to the developer from inside the app.
